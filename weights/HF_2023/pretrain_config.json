@@ -1,0 +1,28 @@
+{
+    "model_type": "Flat_NS-DoT",
+    "is_decoder_only": true,
+    "non_stationary": true,
+    "flat": true,
+    "history_length": 10,
+    "prediction_horizon": 10,
+    "feature_length": 7,
+    "d_model": 256,
+    "d_ff": 1024,
+    "h": 8,
+    "use_temporal_encodings": true,
+    "loss_type": "mse",
+    "pretraining_files": [
+        "2023-01_clean.pt",
+        "2023-02_clean.pt",
+        "2023-03_clean.pt",
+        "2023-04_clean.pt",
+        "2023-05_clean.pt",
+        "2023-06_clean.pt",
+        "2023-07_clean.pt",
+        "2023-08_clean.pt",
+        "2023-09_clean.pt",
+        "2023-10_clean.pt",
+        "2023-11_clean.pt",
+        "2023-12_clean.pt"
+    ]
+}

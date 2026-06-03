@@ -1,0 +1,23 @@
+data:
+  batch_size: 256
+  column_names: []
+  early_stopping_patience: 50
+  epochs: 100
+  history_length: 10
+  learning_rate: 0.0001
+  normalization: max-min
+  prediction_horizon: 10
+  stride: 5
+  weight_decay: 1.0e-05
+model:
+  N: 1
+  d_ff: 1024
+  d_model: 256
+  device: auto
+  dropout: 0.1
+  flat: false
+  h: 8
+  is_decoder_only: true
+  loss_type: mse
+  non_stationary: false
+  use_amp: false

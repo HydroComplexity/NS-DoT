@@ -1,0 +1,20 @@
+# Data Loading and Pipeline Parameters
+
+# Context window size (history length) and forecast horizon
+history_length: 10
+prediction_horizon: 10
+
+
+
+# Normalization method: 'max-min' (standard MinMax scaling) or 'mean' (standard Z-score)
+normalization: "max-min"
+
+# Slicing and batch size parameters
+stride: 5
+batch_size: 256
+epochs: 100
+early_stopping_patience: 50
+
+# Training optimizer parameters
+learning_rate: 0.0001
+weight_decay: 0.00001

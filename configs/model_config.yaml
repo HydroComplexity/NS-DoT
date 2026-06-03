@@ -1,0 +1,40 @@
+# Model Architecture and Flag Configurations
+
+# ==========================================
+# Binary Architecture Flags (8 Combinations)
+# ==========================================
+
+# True: Decoder-only (causal masked); False: Full Encoder-Decoder Seq2Seq
+is_decoder_only: true
+
+# True: Non-Stationary dot-product attention (NS-DoT) + instance-wise norm; False: Stationary
+non_stationary: true
+
+# True: Channel-independent flattening (Feature * sequence_length tokens); False: vectorized tokens
+flat: true
+
+# ==========================================
+# Neural Network Constants
+# ==========================================
+
+# Model dimensionality and Feed-forward expansion factor (usually d_model * 4)
+d_model: 256
+d_ff: 1024
+
+# Number of attention heads (must divide d_model)
+h: 8
+
+# Number of layers in encoder/decoder blocks
+N: 1
+
+# Dropout rate
+dropout: 0.1
+
+# Hardware Device Selector: 'auto' (dynamic check), 'cuda', 'mps' (Apple Metal), or 'cpu'
+device: "auto"
+
+# True: Enable Automatic Mixed Precision (AMP) using bfloat16/float16; False: Disable
+use_amp: false
+
+# The loss function for optimization: 'mse' (Mean Squared Error) or 'nll' (Probabilistic Gaussian Negative Log-Likelihood)
+loss_type: "mse"

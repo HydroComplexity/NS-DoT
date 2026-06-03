@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyCharm / VSCode config
+.idea/
+.vscode/
+.DS_Store
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Large Datasets (Ignore raw/processed but keep directory structures)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Track the sample dataset explicitly
+!data/sample/
+
+# Experiments (Ignore all results except clean reference runs)
+experiments/*
+!experiments/.gitkeep
+!sample_experiments/
+
+# Weights (Pretrained models)
+!weights/
+
+# Ignore large EPS plot files
+*.eps
+
+# Ignore inference files in sample_experiments
+sample_experiments/HF_pretrained/inference/*
+!sample_experiments/HF_pretrained/inference/.gitkeep
+
+# Ignore all run folders inside the timestamp directories, but track the comparison matrices and plots
+sample_experiments/hl_vs_ph/*/*
+!sample_experiments/hl_vs_ph/*/comparison_matrix.pt
+!sample_experiments/hl_vs_ph/*/error_comparison_plot/
